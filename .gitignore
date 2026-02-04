@@ -3,19 +3,8 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-# Data and Models
-data/
-output_dir/
-base_model/
-emb_model/
-results/
-TokenRec/checkpoints/
-TokenRec/data/
-*.npy
-*.csv
-*.pt
-*.pth
-*.tar
+# Large files protection (if any are too large for GitHub 100MB limit, keep those ignored or use LFS)
+# But since you requested to upload csv and pth, I am removing them from here.
 
 # OS generated files
 .DS_Store

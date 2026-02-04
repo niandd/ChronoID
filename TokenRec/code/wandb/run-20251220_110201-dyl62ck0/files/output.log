@@ -1,0 +1,69 @@
+running k-means on cuda:0..
+running k-means on cuda:0..
+[running kmeans]: 4it [00:01,  3.33it/s, center_shift=0.000000, iteration=4, tol=0.000100]
+[running kmeans]: 1it [00:00,  3.57it/s, center_shift=179404.046875, iteration=1, tol=0.000100]
+[running kmeans]: 3it [00:00,  3.44it/s, center_shift=0.000000, iteration=3, tol=0.000100]
+[running kmeans]: 4it [00:01,  3.44it/s, center_shift=0.000000, iteration=4, tol=0.000100]
+VQ: epoch 0 train_loss: 1.9125850689081916 valid_loss: 1.0471082925796509 elapsed 5.61s
+running k-means on cuda:0..
+[running kmeans]: 1it [00:00,  2.86it/s, center_shift=187077.000000, iteration=1, tol=0.000100]
+[running kmeans]: 3it [00:01,  2.87it/s, center_shift=0.000000, iteration=3, tol=0.000100]
+[running kmeans]: 4it [00:01,  2.80it/s, center_shift=101.091713, iteration=4, tol=0.000100]
+[running kmeans]: 5it [00:01,  2.79it/s, center_shift=0.000000, iteration=5, tol=0.000100]
+[running kmeans]: 3it [00:01,  2.83it/s, center_shift=0.000000, iteration=3, tol=0.000100]
+VQ: epoch 10 train_loss: 1.1742582354363826 valid_loss: 0.7518289089202881 elapsed 30.10s
+running k-means on cuda:0..
+running k-means on cuda:0..
+[running kmeans]: 3it [00:01,  2.67it/s, center_shift=0.000000, iteration=3, tol=0.000100]
+[running kmeans]: 0it [00:00, ?it/s]
+[running kmeans]: 4it [00:01,  2.76it/s, center_shift=0.000000, iteration=4, tol=0.000100]
+
+[running kmeans]: 2it [00:00,  2.82it/s, center_shift=0.000000, iteration=2, tol=0.000100]
+VQ: epoch 20 train_loss: 1.1447392952167343 valid_loss: 0.7299590706825256 elapsed 66.97s
+VQ: epoch 30 train_loss: 1.0449799295702744 valid_loss: 0.7055763006210327 elapsed 100.34s
+VQ: epoch 40 train_loss: 1.018344228301955 valid_loss: 0.6753764748573303 elapsed 130.72s
+VQ: epoch 50 train_loss: 1.0014131769854249 valid_loss: 0.6585779190063477 elapsed 162.82s
+VQ: epoch 60 train_loss: 0.9893835794161074 valid_loss: 0.6457738876342773 elapsed 183.91s
+VQ: epoch 70 train_loss: 0.9780617883640238 valid_loss: 0.6342950463294983 elapsed 204.07s
+VQ: epoch 80 train_loss: 0.9714749690414808 valid_loss: 0.6283420920372009 elapsed 227.56s
+VQ: epoch 90 train_loss: 0.9643726162756994 valid_loss: 0.6212015151977539 elapsed 257.71s
+VQ: epoch 100 train_loss: 0.9562692089566246 valid_loss: 0.6145403981208801 elapsed 289.37s
+VQ: epoch 110 train_loss: 0.9528673120324292 valid_loss: 0.6082237362861633 elapsed 319.36s
+VQ: epoch 120 train_loss: 0.9472526706018777 valid_loss: 0.6054331660270691 elapsed 351.19s
+VQ: epoch 130 train_loss: 0.9447140171766771 valid_loss: 0.6018365621566772 elapsed 375.77s
+VQ: epoch 140 train_loss: 0.9413901118893678 valid_loss: 0.596089243888855 elapsed 397.47s
+VQ: epoch 150 train_loss: 0.9372306883375929 valid_loss: 0.593207597732544 elapsed 417.06s
+VQ: epoch 160 train_loss: 0.9344258848947631 valid_loss: 0.5874323844909668 elapsed 447.74s
+VQ: epoch 170 train_loss: 0.9311225214006693 valid_loss: 0.5855982899665833 elapsed 478.14s
+VQ: epoch 180 train_loss: 0.9268572095648063 valid_loss: 0.5832800269126892 elapsed 508.35s
+VQ: epoch 190 train_loss: 0.9254720060554875 valid_loss: 0.5803531408309937 elapsed 540.31s
+VQ: epoch 200 train_loss: 0.9239556553482983 valid_loss: 0.5756298899650574 elapsed 567.91s
+VQ: epoch 210 train_loss: 0.9189044307884193 valid_loss: 0.5756298899650574 elapsed 589.48s
+VQ: epoch 220 train_loss: 0.9174426851058164 valid_loss: 0.573748767375946 elapsed 609.66s
+VQ: epoch 230 train_loss: 0.9155662032437363 valid_loss: 0.5699214339256287 elapsed 635.69s
+VQ: epoch 240 train_loss: 0.9150952624284195 valid_loss: 0.5682657957077026 elapsed 667.36s
+VQ: epoch 250 train_loss: 0.9124901932931007 valid_loss: 0.565352737903595 elapsed 697.23s
+VQ: epoch 260 train_loss: 0.9097043363451005 valid_loss: 0.565352737903595 elapsed 727.33s
+VQ: epoch 270 train_loss: 0.9061440549411612 valid_loss: 0.5618544816970825 elapsed 759.12s
+VQ: epoch 280 train_loss: 0.9038211885883067 valid_loss: 0.5610966086387634 elapsed 779.64s
+VQ: epoch 290 train_loss: 0.9047788767693822 valid_loss: 0.5589736104011536 elapsed 799.61s
+VQ: epoch 300 train_loss: 0.9004688856400902 valid_loss: 0.557259738445282 elapsed 824.25s
+VQ: epoch 310 train_loss: 0.9004110816651026 valid_loss: 0.5566608905792236 elapsed 854.52s
+VQ: epoch 320 train_loss: 0.8985117940537001 valid_loss: 0.5533603429794312 elapsed 884.75s
+VQ: epoch 330 train_loss: 0.8968980300918994 valid_loss: 0.5523477792739868 elapsed 916.43s
+VQ: epoch 340 train_loss: 0.8949327610774934 valid_loss: 0.5496869087219238 elapsed 946.62s
+VQ: epoch 350 train_loss: 0.8931861475324336 valid_loss: 0.5483935475349426 elapsed 970.94s
+VQ: epoch 360 train_loss: 0.8928226982042469 valid_loss: 0.5483935475349426 elapsed 993.25s
+VQ: epoch 370 train_loss: 0.8935408320254971 valid_loss: 0.5471509695053101 elapsed 1013.00s
+VQ: epoch 380 train_loss: 0.893251046364886 valid_loss: 0.5466543436050415 elapsed 1043.17s
+VQ: epoch 390 train_loss: 0.8914463049580152 valid_loss: 0.5453025698661804 elapsed 1073.29s
+VQ: epoch 400 train_loss: 0.8908562634367291 valid_loss: 0.5431488752365112 elapsed 1104.95s
+VQ: epoch 410 train_loss: 0.8904141952555573 valid_loss: 0.5413357019424438 elapsed 1135.16s
+VQ: epoch 420 train_loss: 0.8877458967756555 valid_loss: 0.5413357019424438 elapsed 1162.77s
+VQ: epoch 430 train_loss: 0.8865817651795459 valid_loss: 0.5413357019424438 elapsed 1185.29s
+VQ: epoch 440 train_loss: 0.8867842803206027 valid_loss: 0.5401151776313782 elapsed 1205.12s
+VQ: epoch 450 train_loss: 0.8861386132033495 valid_loss: 0.5393469333648682 elapsed 1232.17s
+VQ: epoch 460 train_loss: 0.8863378012596649 valid_loss: 0.5393433570861816 elapsed 1264.72s
+VQ: epoch 470 train_loss: 0.8858112035290723 valid_loss: 0.5380209684371948 elapsed 1295.13s
+VQ: epoch 480 train_loss: 0.8857713448922402 valid_loss: 0.5380209684371948 elapsed 1325.16s
+VQ: epoch 490 train_loss: 0.8845990720989225 valid_loss: 0.5380209684371948 elapsed 1355.30s

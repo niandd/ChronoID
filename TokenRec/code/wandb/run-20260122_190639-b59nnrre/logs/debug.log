@@ -1,0 +1,32 @@
+2026-01-22 19:06:39,958 INFO    MainThread:1932022 [wandb_setup.py:_flush():68] Configure stats pid to 1932022
+2026-01-22 19:06:39,958 INFO    MainThread:1932022 [wandb_setup.py:_flush():68] Loading settings from /u/dnian/.config/wandb/settings
+2026-01-22 19:06:39,958 INFO    MainThread:1932022 [wandb_setup.py:_flush():68] Loading settings from /data1/dnian/TokenRec/code/wandb/settings
+2026-01-22 19:06:39,959 INFO    MainThread:1932022 [wandb_setup.py:_flush():68] Loading settings from environment variables: {'_require_service': 'True'}
+2026-01-22 19:06:39,959 INFO    MainThread:1932022 [wandb_setup.py:_flush():68] Inferring run settings from compute environment: {'program_relpath': 'code/main.py', 'program': '/data1/dnian/TokenRec/code/main.py'}
+2026-01-22 19:06:39,959 INFO    MainThread:1932022 [wandb_init.py:_log_setup():476] Logging user logs to /data1/dnian/TokenRec/code/wandb/run-20260122_190639-b59nnrre/logs/debug.log
+2026-01-22 19:06:39,959 INFO    MainThread:1932022 [wandb_init.py:_log_setup():477] Logging internal logs to /data1/dnian/TokenRec/code/wandb/run-20260122_190639-b59nnrre/logs/debug-internal.log
+2026-01-22 19:06:39,959 INFO    MainThread:1932022 [wandb_init.py:init():516] calling init triggers
+2026-01-22 19:06:39,959 INFO    MainThread:1932022 [wandb_init.py:init():519] wandb.init called with sweep_config: {}
+config: {'learning_rate': 0.0005, 'batch_size': 512, 'n_epochs': 5000, 'n_embedding': 256, 'm_book': 3, 'l_w_embedding': 1, 'l_w_commitment': 0.25}
+2026-01-22 19:06:39,959 INFO    MainThread:1932022 [wandb_init.py:init():569] starting backend
+2026-01-22 19:06:39,959 INFO    MainThread:1932022 [wandb_init.py:init():573] setting up manager
+2026-01-22 19:06:39,961 INFO    MainThread:1932022 [backend.py:_multiprocessing_setup():102] multiprocessing start_methods=fork,spawn,forkserver, using: spawn
+2026-01-22 19:06:39,962 INFO    MainThread:1932022 [wandb_init.py:init():580] backend started and connected
+2026-01-22 19:06:39,966 INFO    MainThread:1932022 [wandb_init.py:init():658] updated telemetry
+2026-01-22 19:06:41,072 INFO    MainThread:1932022 [wandb_init.py:init():693] communicating run to backend with 60 second timeout
+2026-01-22 19:06:41,409 INFO    MainThread:1932022 [wandb_run.py:_on_init():2000] communicating current version
+2026-01-22 19:06:42,080 INFO    MainThread:1932022 [wandb_run.py:_on_init():2004] got version response upgrade_message: "wandb version 0.24.0 is available!  To upgrade, please run:\n $ pip install wandb --upgrade"
+
+2026-01-22 19:06:42,080 INFO    MainThread:1932022 [wandb_init.py:init():728] starting run threads in backend
+2026-01-22 19:06:42,703 INFO    MainThread:1932022 [wandb_run.py:_console_start():1980] atexit reg
+2026-01-22 19:06:42,703 INFO    MainThread:1932022 [wandb_run.py:_redirect():1838] redirect: SettingsConsole.WRAP_RAW
+2026-01-22 19:06:42,703 INFO    MainThread:1932022 [wandb_run.py:_redirect():1903] Wrapping output streams.
+2026-01-22 19:06:42,704 INFO    MainThread:1932022 [wandb_run.py:_redirect():1925] Redirects installed.
+2026-01-22 19:06:42,704 INFO    MainThread:1932022 [wandb_init.py:init():765] run started, returning control to user process
+2026-01-23 14:54:18,290 INFO    MainThread:1932022 [wandb_run.py:_finish():1746] finishing run niandd/MiniOneRec-MQ/b59nnrre
+2026-01-23 14:54:18,291 INFO    MainThread:1932022 [wandb_run.py:_atexit_cleanup():1949] got exitcode: 0
+2026-01-23 14:54:18,291 INFO    MainThread:1932022 [wandb_run.py:_restore():1932] restore
+2026-01-23 14:54:18,292 INFO    MainThread:1932022 [wandb_run.py:_restore():1938] restore done
+2026-01-23 14:54:24,875 INFO    MainThread:1932022 [wandb_run.py:_footer_history_summary_info():3377] rendering history
+2026-01-23 14:54:24,876 INFO    MainThread:1932022 [wandb_run.py:_footer_history_summary_info():3409] rendering summary
+2026-01-23 14:54:24,883 INFO    MainThread:1932022 [wandb_run.py:_footer_sync_info():3333] logging synced files

@@ -1,0 +1,156 @@
+2026-01-22 18:49:03,039 INFO    StreamThr :1792830 [internal.py:wandb_internal():88] W&B internal server running at pid: 1792830, started at: 2026-01-22 18:49:03.038834
+2026-01-22 18:49:03,041 DEBUG   HandlerThread:1792830 [handler.py:handle_request():138] handle_request: status
+2026-01-22 18:49:03,044 DEBUG   SenderThread:1792830 [sender.py:send_request():317] send_request: status
+2026-01-22 18:49:03,045 DEBUG   SenderThread:1792830 [sender.py:send():303] send: header
+2026-01-22 18:49:03,045 INFO    WriterThread:1792830 [datastore.py:open_for_write():75] open: /data1/dnian/TokenRec/code/wandb/run-20260122_184903-od2oygav/run-od2oygav.wandb
+2026-01-22 18:49:04,081 DEBUG   SenderThread:1792830 [sender.py:send():303] send: run
+2026-01-22 18:49:04,485 DEBUG   HandlerThread:1792830 [handler.py:handle_request():138] handle_request: check_version
+2026-01-22 18:49:04,486 INFO    SenderThread:1792830 [dir_watcher.py:__init__():216] watching files in: /data1/dnian/TokenRec/code/wandb/run-20260122_184903-od2oygav/files
+2026-01-22 18:49:04,486 INFO    SenderThread:1792830 [sender.py:_start_run_threads():928] run started: od2oygav with start time 1769125743.035838
+2026-01-22 18:49:04,486 DEBUG   SenderThread:1792830 [sender.py:send():303] send: summary
+2026-01-22 18:49:04,486 INFO    SenderThread:1792830 [sender.py:_save_file():1171] saving file wandb-summary.json with policy end
+2026-01-22 18:49:04,486 DEBUG   SenderThread:1792830 [sender.py:send_request():317] send_request: check_version
+2026-01-22 18:49:04,587 DEBUG   HandlerThread:1792830 [handler.py:handle_request():138] handle_request: run_start
+2026-01-22 18:49:04,599 DEBUG   HandlerThread:1792830 [meta.py:__init__():34] meta init
+2026-01-22 18:49:04,599 DEBUG   HandlerThread:1792830 [meta.py:__init__():49] meta init done
+2026-01-22 18:49:04,599 DEBUG   HandlerThread:1792830 [meta.py:probe():215] probe
+2026-01-22 18:49:04,606 DEBUG   HandlerThread:1792830 [meta.py:_setup_git():205] setup git
+2026-01-22 18:49:04,630 DEBUG   HandlerThread:1792830 [meta.py:_setup_git():212] setup git done
+2026-01-22 18:49:04,630 DEBUG   HandlerThread:1792830 [meta.py:_save_pip():53] save pip
+2026-01-22 18:49:04,630 DEBUG   HandlerThread:1792830 [meta.py:_save_pip():67] save pip done
+2026-01-22 18:49:04,631 DEBUG   HandlerThread:1792830 [meta.py:_save_conda():74] save conda
+2026-01-22 18:49:05,182 DEBUG   HandlerThread:1792830 [meta.py:_save_conda():84] save conda done
+2026-01-22 18:49:05,182 DEBUG   HandlerThread:1792830 [meta.py:probe():253] probe done
+2026-01-22 18:49:05,189 DEBUG   SenderThread:1792830 [sender.py:send():303] send: files
+2026-01-22 18:49:05,189 INFO    SenderThread:1792830 [sender.py:_save_file():1171] saving file wandb-metadata.json with policy now
+2026-01-22 18:49:05,198 DEBUG   HandlerThread:1792830 [handler.py:handle_request():138] handle_request: stop_status
+2026-01-22 18:49:05,198 DEBUG   SenderThread:1792830 [sender.py:send_request():317] send_request: stop_status
+2026-01-22 18:49:05,437 DEBUG   SenderThread:1792830 [sender.py:send():303] send: telemetry
+2026-01-22 18:49:05,487 INFO    Thread-12 :1792830 [dir_watcher.py:_on_file_created():275] file/dir created: /data1/dnian/TokenRec/code/wandb/run-20260122_184903-od2oygav/files/requirements.txt
+2026-01-22 18:49:05,488 INFO    Thread-12 :1792830 [dir_watcher.py:_on_file_created():275] file/dir created: /data1/dnian/TokenRec/code/wandb/run-20260122_184903-od2oygav/files/wandb-summary.json
+2026-01-22 18:49:05,488 INFO    Thread-12 :1792830 [dir_watcher.py:_on_file_created():275] file/dir created: /data1/dnian/TokenRec/code/wandb/run-20260122_184903-od2oygav/files/conda-environment.yaml
+2026-01-22 18:49:05,488 INFO    Thread-12 :1792830 [dir_watcher.py:_on_file_created():275] file/dir created: /data1/dnian/TokenRec/code/wandb/run-20260122_184903-od2oygav/files/wandb-metadata.json
+2026-01-22 18:49:05,564 INFO    Thread-16 :1792830 [upload_job.py:push():143] Uploaded file /tmp/tmp5t_oxrh0wandb/nutyf1at-wandb-metadata.json
+2026-01-22 18:49:32,545 DEBUG   HandlerThread:1792830 [handler.py:handle_request():138] handle_request: stop_status
+2026-01-22 18:49:32,546 DEBUG   SenderThread:1792830 [sender.py:send_request():317] send_request: stop_status
+2026-01-22 18:49:34,497 INFO    Thread-12 :1792830 [dir_watcher.py:_on_file_modified():292] file/dir modified: /data1/dnian/TokenRec/code/wandb/run-20260122_184903-od2oygav/files/config.yaml
+2026-01-22 18:49:35,497 INFO    Thread-12 :1792830 [dir_watcher.py:_on_file_created():275] file/dir created: /data1/dnian/TokenRec/code/wandb/run-20260122_184903-od2oygav/files/output.log
+2026-01-22 18:49:37,498 INFO    Thread-12 :1792830 [dir_watcher.py:_on_file_modified():292] file/dir modified: /data1/dnian/TokenRec/code/wandb/run-20260122_184903-od2oygav/files/output.log
+2026-01-22 18:49:39,500 INFO    Thread-12 :1792830 [dir_watcher.py:_on_file_modified():292] file/dir modified: /data1/dnian/TokenRec/code/wandb/run-20260122_184903-od2oygav/files/output.log
+2026-01-22 18:49:39,781 DEBUG   SenderThread:1792830 [sender.py:send():303] send: stats
+2026-01-22 18:49:47,719 DEBUG   HandlerThread:1792830 [handler.py:handle_request():138] handle_request: stop_status
+2026-01-22 18:49:47,719 DEBUG   SenderThread:1792830 [sender.py:send_request():317] send_request: stop_status
+2026-01-22 18:49:50,435 DEBUG   HandlerThread:1792830 [handler.py:handle_request():138] handle_request: partial_history
+2026-01-22 18:49:50,436 DEBUG   SenderThread:1792830 [sender.py:send():303] send: history
+2026-01-22 18:49:50,438 DEBUG   SenderThread:1792830 [sender.py:send():303] send: summary
+2026-01-22 18:49:50,440 INFO    SenderThread:1792830 [sender.py:_save_file():1171] saving file wandb-summary.json with policy end
+2026-01-22 18:49:50,504 INFO    Thread-12 :1792830 [dir_watcher.py:_on_file_modified():292] file/dir modified: /data1/dnian/TokenRec/code/wandb/run-20260122_184903-od2oygav/files/wandb-summary.json
+2026-01-22 18:49:50,903 DEBUG   SenderThread:1792830 [sender.py:send():303] send: exit
+2026-01-22 18:49:50,903 INFO    SenderThread:1792830 [sender.py:send_exit():442] handling exit code: 1
+2026-01-22 18:49:50,903 INFO    SenderThread:1792830 [sender.py:send_exit():444] handling runtime: 46
+2026-01-22 18:49:50,904 INFO    SenderThread:1792830 [sender.py:_save_file():1171] saving file wandb-summary.json with policy end
+2026-01-22 18:49:50,904 INFO    SenderThread:1792830 [sender.py:send_exit():450] send defer
+2026-01-22 18:49:50,904 DEBUG   HandlerThread:1792830 [handler.py:handle_request():138] handle_request: defer
+2026-01-22 18:49:50,904 INFO    HandlerThread:1792830 [handler.py:handle_request_defer():161] handle defer: 0
+2026-01-22 18:49:50,904 DEBUG   SenderThread:1792830 [sender.py:send_request():317] send_request: defer
+2026-01-22 18:49:50,905 INFO    SenderThread:1792830 [sender.py:send_request_defer():459] handle sender defer: 0
+2026-01-22 18:49:50,905 INFO    SenderThread:1792830 [sender.py:transition_state():463] send defer: 1
+2026-01-22 18:49:50,905 DEBUG   HandlerThread:1792830 [handler.py:handle_request():138] handle_request: defer
+2026-01-22 18:49:50,905 INFO    HandlerThread:1792830 [handler.py:handle_request_defer():161] handle defer: 1
+2026-01-22 18:49:51,452 DEBUG   SenderThread:1792830 [sender.py:send_request():317] send_request: defer
+2026-01-22 18:49:51,453 INFO    SenderThread:1792830 [sender.py:send_request_defer():459] handle sender defer: 1
+2026-01-22 18:49:51,453 INFO    SenderThread:1792830 [sender.py:transition_state():463] send defer: 2
+2026-01-22 18:49:51,453 DEBUG   SenderThread:1792830 [sender.py:send():303] send: stats
+2026-01-22 18:49:51,454 DEBUG   HandlerThread:1792830 [handler.py:handle_request():138] handle_request: defer
+2026-01-22 18:49:51,454 INFO    HandlerThread:1792830 [handler.py:handle_request_defer():161] handle defer: 2
+2026-01-22 18:49:51,454 DEBUG   SenderThread:1792830 [sender.py:send_request():317] send_request: defer
+2026-01-22 18:49:51,454 INFO    SenderThread:1792830 [sender.py:send_request_defer():459] handle sender defer: 2
+2026-01-22 18:49:51,454 INFO    SenderThread:1792830 [sender.py:transition_state():463] send defer: 3
+2026-01-22 18:49:51,454 DEBUG   HandlerThread:1792830 [handler.py:handle_request():138] handle_request: defer
+2026-01-22 18:49:51,455 INFO    HandlerThread:1792830 [handler.py:handle_request_defer():161] handle defer: 3
+2026-01-22 18:49:51,455 DEBUG   SenderThread:1792830 [sender.py:send_request():317] send_request: defer
+2026-01-22 18:49:51,455 INFO    SenderThread:1792830 [sender.py:send_request_defer():459] handle sender defer: 3
+2026-01-22 18:49:51,455 INFO    SenderThread:1792830 [sender.py:transition_state():463] send defer: 4
+2026-01-22 18:49:51,455 DEBUG   HandlerThread:1792830 [handler.py:handle_request():138] handle_request: defer
+2026-01-22 18:49:51,455 INFO    HandlerThread:1792830 [handler.py:handle_request_defer():161] handle defer: 4
+2026-01-22 18:49:51,455 DEBUG   SenderThread:1792830 [sender.py:send():303] send: summary
+2026-01-22 18:49:51,456 INFO    SenderThread:1792830 [sender.py:_save_file():1171] saving file wandb-summary.json with policy end
+2026-01-22 18:49:51,456 DEBUG   SenderThread:1792830 [sender.py:send_request():317] send_request: defer
+2026-01-22 18:49:51,456 INFO    SenderThread:1792830 [sender.py:send_request_defer():459] handle sender defer: 4
+2026-01-22 18:49:51,456 INFO    SenderThread:1792830 [sender.py:transition_state():463] send defer: 5
+2026-01-22 18:49:51,456 DEBUG   HandlerThread:1792830 [handler.py:handle_request():138] handle_request: defer
+2026-01-22 18:49:51,456 INFO    HandlerThread:1792830 [handler.py:handle_request_defer():161] handle defer: 5
+2026-01-22 18:49:51,456 DEBUG   SenderThread:1792830 [sender.py:send_request():317] send_request: defer
+2026-01-22 18:49:51,456 INFO    SenderThread:1792830 [sender.py:send_request_defer():459] handle sender defer: 5
+2026-01-22 18:49:51,456 INFO    SenderThread:1792830 [sender.py:transition_state():463] send defer: 6
+2026-01-22 18:49:51,457 DEBUG   HandlerThread:1792830 [handler.py:handle_request():138] handle_request: defer
+2026-01-22 18:49:51,457 INFO    HandlerThread:1792830 [handler.py:handle_request_defer():161] handle defer: 6
+2026-01-22 18:49:51,457 DEBUG   SenderThread:1792830 [sender.py:send_request():317] send_request: defer
+2026-01-22 18:49:51,457 INFO    SenderThread:1792830 [sender.py:send_request_defer():459] handle sender defer: 6
+2026-01-22 18:49:51,505 INFO    Thread-12 :1792830 [dir_watcher.py:_on_file_modified():292] file/dir modified: /data1/dnian/TokenRec/code/wandb/run-20260122_184903-od2oygav/files/wandb-summary.json
+2026-01-22 18:49:51,903 DEBUG   HandlerThread:1792830 [handler.py:handle_request():138] handle_request: poll_exit
+2026-01-22 18:49:53,302 INFO    SenderThread:1792830 [sender.py:transition_state():463] send defer: 7
+2026-01-22 18:49:53,303 DEBUG   SenderThread:1792830 [sender.py:send_request():317] send_request: poll_exit
+2026-01-22 18:49:53,303 DEBUG   HandlerThread:1792830 [handler.py:handle_request():138] handle_request: defer
+2026-01-22 18:49:53,304 INFO    HandlerThread:1792830 [handler.py:handle_request_defer():161] handle defer: 7
+2026-01-22 18:49:53,304 DEBUG   SenderThread:1792830 [sender.py:send_request():317] send_request: defer
+2026-01-22 18:49:53,304 INFO    SenderThread:1792830 [sender.py:send_request_defer():459] handle sender defer: 7
+2026-01-22 18:49:53,304 INFO    SenderThread:1792830 [dir_watcher.py:finish():362] shutting down directory watcher
+2026-01-22 18:49:53,506 INFO    SenderThread:1792830 [dir_watcher.py:_on_file_modified():292] file/dir modified: /data1/dnian/TokenRec/code/wandb/run-20260122_184903-od2oygav/files/output.log
+2026-01-22 18:49:53,506 INFO    SenderThread:1792830 [dir_watcher.py:finish():392] scan: /data1/dnian/TokenRec/code/wandb/run-20260122_184903-od2oygav/files
+2026-01-22 18:49:53,506 INFO    SenderThread:1792830 [dir_watcher.py:finish():406] scan save: /data1/dnian/TokenRec/code/wandb/run-20260122_184903-od2oygav/files/output.log output.log
+2026-01-22 18:49:53,506 INFO    SenderThread:1792830 [dir_watcher.py:finish():406] scan save: /data1/dnian/TokenRec/code/wandb/run-20260122_184903-od2oygav/files/conda-environment.yaml conda-environment.yaml
+2026-01-22 18:49:53,506 INFO    SenderThread:1792830 [dir_watcher.py:finish():406] scan save: /data1/dnian/TokenRec/code/wandb/run-20260122_184903-od2oygav/files/config.yaml config.yaml
+2026-01-22 18:49:53,507 INFO    SenderThread:1792830 [dir_watcher.py:finish():406] scan save: /data1/dnian/TokenRec/code/wandb/run-20260122_184903-od2oygav/files/wandb-metadata.json wandb-metadata.json
+2026-01-22 18:49:53,507 INFO    SenderThread:1792830 [dir_watcher.py:finish():406] scan save: /data1/dnian/TokenRec/code/wandb/run-20260122_184903-od2oygav/files/requirements.txt requirements.txt
+2026-01-22 18:49:53,510 INFO    SenderThread:1792830 [dir_watcher.py:finish():406] scan save: /data1/dnian/TokenRec/code/wandb/run-20260122_184903-od2oygav/files/wandb-summary.json wandb-summary.json
+2026-01-22 18:49:53,510 INFO    SenderThread:1792830 [sender.py:transition_state():463] send defer: 8
+2026-01-22 18:49:53,517 DEBUG   HandlerThread:1792830 [handler.py:handle_request():138] handle_request: defer
+2026-01-22 18:49:53,520 INFO    HandlerThread:1792830 [handler.py:handle_request_defer():161] handle defer: 8
+2026-01-22 18:49:53,520 DEBUG   SenderThread:1792830 [sender.py:send_request():317] send_request: defer
+2026-01-22 18:49:53,521 INFO    SenderThread:1792830 [sender.py:send_request_defer():459] handle sender defer: 8
+2026-01-22 18:49:53,521 INFO    SenderThread:1792830 [file_pusher.py:finish():168] shutting down file pusher
+2026-01-22 18:49:53,984 INFO    Thread-20 :1792830 [upload_job.py:push():143] Uploaded file /data1/dnian/TokenRec/code/wandb/run-20260122_184903-od2oygav/files/requirements.txt
+2026-01-22 18:49:54,055 INFO    Thread-19 :1792830 [upload_job.py:push():143] Uploaded file /data1/dnian/TokenRec/code/wandb/run-20260122_184903-od2oygav/files/config.yaml
+2026-01-22 18:49:54,139 INFO    Thread-17 :1792830 [upload_job.py:push():143] Uploaded file /data1/dnian/TokenRec/code/wandb/run-20260122_184903-od2oygav/files/output.log
+2026-01-22 18:49:54,141 INFO    Thread-18 :1792830 [upload_job.py:push():143] Uploaded file /data1/dnian/TokenRec/code/wandb/run-20260122_184903-od2oygav/files/conda-environment.yaml
+2026-01-22 18:49:54,157 INFO    Thread-21 :1792830 [upload_job.py:push():143] Uploaded file /data1/dnian/TokenRec/code/wandb/run-20260122_184903-od2oygav/files/wandb-summary.json
+2026-01-22 18:49:54,358 INFO    Thread-11 :1792830 [sender.py:transition_state():463] send defer: 9
+2026-01-22 18:49:54,359 DEBUG   HandlerThread:1792830 [handler.py:handle_request():138] handle_request: defer
+2026-01-22 18:49:54,359 INFO    HandlerThread:1792830 [handler.py:handle_request_defer():161] handle defer: 9
+2026-01-22 18:49:54,359 DEBUG   SenderThread:1792830 [sender.py:send_request():317] send_request: defer
+2026-01-22 18:49:54,359 INFO    SenderThread:1792830 [sender.py:send_request_defer():459] handle sender defer: 9
+2026-01-22 18:49:54,359 INFO    SenderThread:1792830 [file_pusher.py:join():173] waiting for file pusher
+2026-01-22 18:49:54,360 INFO    SenderThread:1792830 [sender.py:transition_state():463] send defer: 10
+2026-01-22 18:49:54,360 DEBUG   HandlerThread:1792830 [handler.py:handle_request():138] handle_request: defer
+2026-01-22 18:49:54,360 INFO    HandlerThread:1792830 [handler.py:handle_request_defer():161] handle defer: 10
+2026-01-22 18:49:54,360 DEBUG   SenderThread:1792830 [sender.py:send_request():317] send_request: defer
+2026-01-22 18:49:54,360 INFO    SenderThread:1792830 [sender.py:send_request_defer():459] handle sender defer: 10
+2026-01-22 18:49:54,449 INFO    SenderThread:1792830 [sender.py:transition_state():463] send defer: 11
+2026-01-22 18:49:54,450 DEBUG   HandlerThread:1792830 [handler.py:handle_request():138] handle_request: defer
+2026-01-22 18:49:54,450 INFO    HandlerThread:1792830 [handler.py:handle_request_defer():161] handle defer: 11
+2026-01-22 18:49:54,450 DEBUG   SenderThread:1792830 [sender.py:send_request():317] send_request: defer
+2026-01-22 18:49:54,451 INFO    SenderThread:1792830 [sender.py:send_request_defer():459] handle sender defer: 11
+2026-01-22 18:49:54,451 INFO    SenderThread:1792830 [sender.py:transition_state():463] send defer: 12
+2026-01-22 18:49:54,451 DEBUG   HandlerThread:1792830 [handler.py:handle_request():138] handle_request: defer
+2026-01-22 18:49:54,452 DEBUG   SenderThread:1792830 [sender.py:send():303] send: final
+2026-01-22 18:49:54,452 INFO    HandlerThread:1792830 [handler.py:handle_request_defer():161] handle defer: 12
+2026-01-22 18:49:54,452 DEBUG   SenderThread:1792830 [sender.py:send():303] send: footer
+2026-01-22 18:49:54,452 DEBUG   SenderThread:1792830 [sender.py:send_request():317] send_request: defer
+2026-01-22 18:49:54,452 INFO    SenderThread:1792830 [sender.py:send_request_defer():459] handle sender defer: 12
+2026-01-22 18:49:54,454 DEBUG   HandlerThread:1792830 [handler.py:handle_request():138] handle_request: poll_exit
+2026-01-22 18:49:54,454 DEBUG   SenderThread:1792830 [sender.py:send_request():317] send_request: poll_exit
+2026-01-22 18:49:54,454 DEBUG   HandlerThread:1792830 [handler.py:handle_request():138] handle_request: server_info
+2026-01-22 18:49:54,455 DEBUG   SenderThread:1792830 [sender.py:send_request():317] send_request: server_info
+2026-01-22 18:49:54,458 DEBUG   HandlerThread:1792830 [handler.py:handle_request():138] handle_request: get_summary
+2026-01-22 18:49:54,459 DEBUG   HandlerThread:1792830 [handler.py:handle_request():138] handle_request: sampled_history
+2026-01-22 18:49:54,665 INFO    MainThread:1792830 [wandb_run.py:_footer_history_summary_info():3377] rendering history
+2026-01-22 18:49:54,665 INFO    MainThread:1792830 [wandb_run.py:_footer_history_summary_info():3409] rendering summary
+2026-01-22 18:49:54,665 INFO    MainThread:1792830 [wandb_run.py:_footer_sync_info():3333] logging synced files
+2026-01-22 18:49:54,666 DEBUG   HandlerThread:1792830 [handler.py:handle_request():138] handle_request: shutdown
+2026-01-22 18:49:54,666 INFO    HandlerThread:1792830 [handler.py:finish():814] shutting down handler
+2026-01-22 18:49:55,452 INFO    WriterThread:1792830 [datastore.py:close():279] close: /data1/dnian/TokenRec/code/wandb/run-20260122_184903-od2oygav/run-od2oygav.wandb
+2026-01-22 18:49:55,664 INFO    SenderThread:1792830 [sender.py:finish():1331] shutting down sender
+2026-01-22 18:49:55,665 INFO    SenderThread:1792830 [file_pusher.py:finish():168] shutting down file pusher
+2026-01-22 18:49:55,665 INFO    SenderThread:1792830 [file_pusher.py:join():173] waiting for file pusher
+2026-01-22 18:49:55,669 INFO    MainThread:1792830 [internal.py:handle_exit():78] Internal process exited
