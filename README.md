@@ -1,4 +1,4 @@
-**OneTimeRec** is the first **generative recommendation** framework to incorporate temporal information, providing an end-to-end workflow spanning **SID construction**, **supervised fine-tuning (SFT)**, and recommendation-oriented **reinforcement learning (RL)**. 
+**ChronoID** is the first **generative recommendation** framework to incorporate temporal information, providing an end-to-end workflow spanning **SID construction**, **supervised fine-tuning (SFT)**, and recommendation-oriented **reinforcement learning (RL)**. 
 
 ## 🚀 Quickstart
 
@@ -8,8 +8,8 @@ Reproduction can be achieved with just 4–8 L40S GPUs.
 ### 1. Create an isolated Python environment
 
 ```bash
-conda create -n OneTimeRec python=3.11 -y
-conda activate OneTimeRec
+conda create -n ChronoID python=3.11 -y
+conda activate ChronoID
 ```
 
 ### 2. Install required packages
@@ -47,13 +47,13 @@ bash evaluate.sh
 ### 1. Environment Setup
 - **1.1 Clone the repo**
 ```
-git clone https://github.com/niandd/OneTimeRec.git
-cd OneTimeRec
+git clone https://github.com/niandd/ChronoID.git
+cd ChronoID
 ```
 - **1.2 Create and activate a conda env**
 ```
-conda create -n OneTimeRec python=3.11 -y
-conda activate OneTimeRec
+conda create -n ChronoID python=3.11 -y
+conda activate ChronoID
 ```
 - **1.3 Install dependencies**
 ```
@@ -101,7 +101,7 @@ bash rq/rqvae.sh \
 
 - **3.1.2 Train TokenRec on the embeddings(run either RQ-VAE or TokenRec)**
 
-First, move the embedding file to the `OneTimeRec/TokenRec/data` folder.
+First, move the embedding file to the `ChronoID/TokenRec/data` folder.
 Then run the following command to start training:
 ```bash
 python TokenRec/code/main.py --dataset=Industrial_and_Scientific --vq --train_vq --vq_model=MQ --n_token=256 --n_book=3
