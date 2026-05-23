@@ -67,6 +67,8 @@ pip install -r requirements.txt
   [Amazon Reviews 2023](https://amazon-reviews-2023.github.io/), 
   [Amazon Reviews 2018](https://cseweb.ucsd.edu/~jmcauley/datasets/amazon_v2/), 
   [Amazon Reviews 2014](https://cseweb.ucsd.edu/~jmcauley/datasets/amazon/links.html).
+  
+  The Mercari dataset is already available in `data/` (`Mercari_5.json` and `meta_Mercari.json`).
 - **2.2 Filter and preprocess**
 ```
 bash data/amazon18_data_process.sh \
