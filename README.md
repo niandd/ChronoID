@@ -169,42 +169,6 @@ We are actively extending MiniOneRec’s capabilities. The following enhancement
  
 ---
 
-## 🙏 Acknowledgements
-
-This repository reuses or adapts portions of code from the following open-source projects. We gratefully acknowledge their authors and contributors:
-
-- [MiniOneRec](https://github.com/AkaliKong/MiniOneRec)
-- [TokenRec](https://github.com/Quhaoh233/TokenRec)
-
----
-
-## 🔖 Citation <!-- omit in toc -->
-
-If you find our code/paper/model helpful, please consider citing our papers 📝 and staring us ⭐️！
-
-```bib
-@misc{MiniOneRec,
-      title={MiniOneRec: An Open-Source Framework for Scaling Generative Recommendation}, 
-      author={Xiaoyu Kong and Leheng Sheng and Junfei Tan and Yuxin Chen and Jiancan Wu and An Zhang and Xiang Wang and Xiangnan He},
-      year={2025},
-      eprint={2510.24431},
-      archivePrefix={arXiv},
-      primaryClass={cs.IR},
-}
-
-@article{qu2025tokenrec,
-  title={Tokenrec: Learning to tokenize id for llm-based generative recommendations},
-  author={Qu, Haohao and Fan, Wenqi and Zhao, Zihuai and Li, Qing},
-  journal={IEEE Transactions on Knowledge and Data Engineering},
-  year={2025},
-  publisher={IEEE}
-}
-
-
-
-```
-
----
 
 <div align="center">
 We welcome contributions from the community! 🤝
