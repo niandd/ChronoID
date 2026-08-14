@@ -6,6 +6,10 @@ __pycache__/
 # Large files protection (if any are too large for GitHub 100MB limit, keep those ignored or use LFS)
 # But since you requested to upload csv and pth, I am removing them from here.
 
+# Experiment tracking logs (contain machine/user metadata)
+wandb/
+**/wandb/
+
 # OS generated files
 .DS_Store
 .DS_Store?
