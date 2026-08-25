@@ -24,13 +24,8 @@ pip install -r requirements.txt
 bash sft.sh
 ```
 
-### 4. Recommendation-Oriented RL
 
-```bash
-bash rl.sh
-```
-
-### 5. Run the evaluation bash
+### 4. Run the evaluation bash
 
 ```bash
 bash evaluate.sh
@@ -133,15 +128,8 @@ bash sft.sh \
      --item_meta_path your_.item.json_path
 ```
 
-### 5. Recommendation-Oriented RL
-> (Optional) For production-scale datasets, considering the cost of reinforcement learning and diminishing marginal returns, you can perform the RL stage using only a relatively small subset on the order of tens of thousands of samples.
-```
-bash rl.sh \
-     --model_path your_model_path \
-     --output_dir output_dir \
-```
 
-### 6. Offline Evaluation
+### 5. Offline Evaluation
 
 ```
 bash evaluate.sh \
