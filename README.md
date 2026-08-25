@@ -138,6 +138,30 @@ bash evaluate.sh \
 
 ---
 
+## 📜 Experimental Configurations
+
+### Stage 1: Codebook Training
+
+| Hyperparameter | Value |
+|:---|---:|
+| Text Embedding Dimension | 2560 |
+| Temporal Encoding Dimension | 768 |
+| Number of Codebooks (*M*) | 3 |
+| Codes per Codebook (*K*) | 256 |
+| Code Dimension (*d*) | 42 |
+| Training Epochs | 10,000 |
+
+### Stage 2: Supervised Fine-Tuning (SFT)
+
+| Hyperparameter | Value |
+|:---|---:|
+| Learning Rate | 3e-4 |
+| Batch Size (per GPU) | 1024 |
+| Micro Batch Size | 8 |
+| Optimizer | AdamW |
+| Total Training Epochs | 10 |
+
+
 <!-- ## 📝 Upcoming Features
 
 We are actively extending MiniOneRec’s capabilities. The following enhancements are already on our roadmap:
