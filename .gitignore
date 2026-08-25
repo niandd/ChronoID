@@ -3,12 +3,29 @@ __pycache__/
 *.py[cod]
 *$py.class
 
-# Large files protection (if any are too large for GitHub 100MB limit, keep those ignored or use LFS)
-# But since you requested to upload csv and pth, I am removing them from here.
-
 # Experiment tracking logs (contain machine/user metadata)
 wandb/
 **/wandb/
+
+# Training / evaluation outputs
+# These carry run metadata: transformers writes logging_dir as
+# runs/<timestamp>_<hostname>, plus training_args.bin and trainer_state.json.
+output_dir/
+output/
+results/
+temp/
+runs/
+**/runs/
+
+# Model weights and cached arrays
+*.pth
+*.pt
+*.bin
+*.npy
+
+# Checkpoint directories (keep the placeholder readme so the layout survives)
+TokenRec/checkpoints/*
+!TokenRec/checkpoints/readme.md
 
 # OS generated files
 .DS_Store
